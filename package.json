@@ -1,0 +1,29 @@
+{
+  "name": "lentera",
+  "version": "1.0.0",
+  "description": "Lentera: a local command line agent with long-term memory, gift lists and reminders on 0GM-2.0.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "chat": "tsx src/chat.ts",
+    "save": "tsx src/save.ts",
+    "ask": "tsx src/ask.ts",
+    "tool": "tsx src/tool.ts",
+    "clear": "tsx src/clear.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts"
+  },
+  "dependencies": {
+    "js-tiktoken": "^1.0.21",
+    "openai": "^7.74.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  }
+}
